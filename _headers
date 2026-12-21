@@ -2,3 +2,8 @@
   X-Frame-Options: DENY
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
+
+/assets/dl/*
+  X-Robots-Tag: noindex, nofollow
+/pages/dl-*
+  X-Robots-Tag: noindex, nofollow
